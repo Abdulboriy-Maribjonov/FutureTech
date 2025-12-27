@@ -1,0 +1,27 @@
+@font-face {
+    font-family: 'kumb';
+    src: url('./Kumbh_Sans/KumbhSans-VariableFont_YOPQ,wght.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'inter';
+    src: url('./Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #141414;
+}
+.container{
+    width: 90%;
+    max-width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+button{
+    cursor: pointer;
+}
